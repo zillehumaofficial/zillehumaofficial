@@ -37,6 +37,14 @@ I work across remote sensing and GIS, climate change, agriculture, eco-tourism, 
 | Climate advocacy | World Environment Day 2025 "Resilient & Rising Pakistan" (PPAF/GBRSP) trainer and climate advocate |
 | Agriculture and tourism | Cherry Festival Rakaposhi, Nagar — women entrepreneurs, tourism and gemstones |
 
+## Sessions, trainings and awards
+
+|  |  |
+|---|---|
+| <img src="images/ba-ikhtiyar-khawateen-nagar.jpg" width="240" alt="Ba Ikhtiyar Khawateen Project training, District Nagar (GBRSP, PPAF, IRM)"><br>Ba Ikhtiyar Khawateen Project training, District Nagar (GBRSP, PPAF, IRM) | <img src="images/cherry-festival-rakaposhi.jpg" width="240" alt="5th National Cherry Festival, Rakaposhi, Nagar — shield of appreciation"><br>5th National Cherry Festival, Rakaposhi, Nagar — shield of appreciation |
+| <img src="images/world-environment-day-2025.jpg" width="240" alt="World Environment Day 2025 Resilient & Rising Pakistan (PPAF/GBRSP)"><br>World Environment Day 2025 Resilient & Rising Pakistan (PPAF/GBRSP) | <img src="images/gvttc-nagar-teaching.jpg" width="240" alt="Computer Applications & Office Management teaching at GVTTC Nagar"><br>Computer Applications & Office Management teaching at GVTTC Nagar |
+| <img src="images/nyccc-coy-climate.jpg" width="240" alt="NYCCC National Conference / COY Pakistan climate-youth work"><br>NYCCC National Conference / COY Pakistan climate-youth work | <img src="images/digital-marketing-workshop-nagar.jpg" width="240" alt="FREE Digital Marketing Workshop for women, Nagar District — coordinator"><br>FREE Digital Marketing Workshop for women, Nagar District — coordinator |
+
 ## Skills
 
 | Area | Skills |
