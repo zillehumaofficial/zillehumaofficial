@@ -79,3 +79,17 @@ Urdu, English, Burushaski, Shina
 | YouTube | https://www.youtube.com/@LearnGISWithZilleHuma |
 
 Open to projects and collaboration in GIS and remote sensing, climate change, agriculture, eco-tourism, digital literacy and women empowerment.
+
+
+## My Core Services
+
+| # | Core Service | Details |
+|---|---|---|
+| 1 | Information Technology and Digital Solutions | IT skills training, digital literacy, graphic design, digital marketing, web development, GIS, remote sensing, spatial data analysis, and digital platforms. |
+| 2 | Technical and Vocational Skills Development | Practical training, capacity building, career development, and employability support. |
+| 3 | Agriculture and Rural Enterprise | Sustainable agriculture, horticulture, value addition, food processing, local products, and rural business development. |
+| 4 | Ecotourism and Sustainable Tourism | Community based tourism, local enterprise support, cultural promotion, and responsible tourism initiatives. |
+| 5 | Climate Action and Environmental Sustainability | Climate awareness, environmental conservation, climate risk assessment, disaster risk reduction, and community resilience. |
+| 6 | Entrepreneurship and Business Development | Business planning, startup support, product development, digital business services, market access, and entrepreneurship training. |
+| 7 | Women and Youth Development | Digital inclusion, leadership, skills development, entrepreneurship, and economic participation. |
+| 8 | Research and Consultancy | GIS and remote sensing research, community assessments, project planning, training, monitoring and evaluation, and development consultancy. |
