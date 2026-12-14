@@ -1,6 +1,6 @@
 # Zill-e-huma
 
-**MS Remote Sensing & GIS | Climate Change, Flood Mapping & Agriculture | Digital Literacy & Women Empowerment Trainer | Founder, North Elegance Hub & Info Finder Eco-Tourism | Gilgit-Baltistan, Pakistan**
+**MS Remote Sensing & GIS | Climate Change, Flood Mapping & Agriculture | Digital Literacy & Women Empowerment Trainer | Co-Founder, North Elegance Hub & Founder, Info Finder Eco-Tourism | Gilgit-Baltistan, Pakistan**
 
 I work across remote sensing and GIS, climate change, agriculture, eco-tourism, digital literacy and women empowerment in Gilgit-Baltistan. Across Gilgit-Baltistan, I have trained **1,000+ women** and completed **100+ projects** in digital literacy, climate change, agriculture and eco-tourism.
 
@@ -15,7 +15,7 @@ I work across remote sensing and GIS, climate change, agriculture, eco-tourism, 
 
 | Role | Organisation | Period |
 |---|---|---|
-| Founder | North Elegance Hub — women's IT and vocational training, Gilgit-Baltistan | 2022 – Present |
+| Co-Founder | North Elegance Hub — women's IT and vocational training, Gilgit-Baltistan | 2022 – Present |
 | Trainer, CFO and CEO | Binary Hub — freelancing hub, Gilgit | 2022 – 2024 |
 | Founder | Info Finder Eco-Tourism (AKRSP-supported) | 2023 – Present |
 | Digital Marketing Trainer | Ba Ikhtiyar Khawateen Project — GBRSP, IRM and PPAF | 2026 |
